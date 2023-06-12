@@ -33,7 +33,8 @@ Quiver, a Quora clone, is a website for users to ask and answer questions.
 * Logged in users can delete their comments.
 
 
-## Future Features
+## Bonus/Future Features
+* Upvotes
 * Direct Messages
 ### Spaces - create, read, update, delete
 * Logged in users can create spaces.
