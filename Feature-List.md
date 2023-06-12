@@ -26,17 +26,23 @@ Quiver, a Quora clone, is a website for users to ask and answer questions.
 * Logged in users can update details of a posts they created. 
 * Logged in users can delete their own posts. 
 
-## 4. Spaces - create, read, update, delete
+## 4. Comments - create, read, update, delete
+* Logged in users can comment on answers and posts.
+* Logged in users can update their comment.
+* Visitors can see comments.
+* Logged in users can delete their comments.
+
+
+## Future Features
+* Direct Messages
+### Spaces - create, read, update, delete
 * Logged in users can create spaces.
 * Logged in users can update their spaces.
 * Logged in users can read the questions their spaces.
 * Logged in users can delete the messages they sent.
 
-## 5. Membership - create, read, delete
+### Membership - create, read, delete
 * Logged in users can join a space. 
 * Logged in users can read questions in spaces.
 * Logged in users can leave a space they have joined
-
-## Future Features
-* Direct Messages
 
