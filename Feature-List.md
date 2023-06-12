@@ -8,31 +8,35 @@ Quiver, a Quora clone, is a website for users to ask and answer questions.
 * Logged in users are directed to their home page after logging in.
 * Logged out users are directed back to the login page.
 
-## 2. Servers - create, read, update, delete
-* Logged in users can ask, answer and upvote questions.
-* Logged in users can update their own server’s name.
-* Logged in users can see servers that they are members of, and discover public servers they are not members of.
-* Logged in users can delete the servers that they create.
+## 2. Questions - create, read, update, delete
+* Logged in users ask questions.
+* Logged in users can update their own questions.
+* Logged in users can see all questions.
+* Logged in users can delete the questions they asked.
 
-## 3. Channel - create, read, update, delete
-* Logged in users can create channels in servers they own.
-* Logged in users can see the list of channels in servers they are members of.
-* Logged in users can update details of a channel in a server they own. 
-* Logged in users can delete channels in a server they own. 
+## 2. Answers - create, read, update, delete
+* Logged in users can answer questions.
+* Logged in users can update their answers.
+* Logged in users can see answers of questions.
+* Logged in users can delete theirs given answers.
 
-## 4. Chat - create, read, delete
-* Logged in users can create messages in channels of servers that they are members of.
-* Logged in users can read the messages sent by themselves and other users.
+## 3. Posts - create, read, update, delete
+* Logged in users can create posts.
+* Logged in users can see the list of posts in their feed.
+* Logged in users can update details of a posts they created. 
+* Logged in users can delete their own posts. 
+
+## 4. Spaces - create, read, update, delete
+* Logged in users can create spaces.
+* Logged in users can update their spaces.
+* Logged in users can read the questions their spaces.
 * Logged in users can delete the messages they sent.
 
 ## 5. Membership - create, read, delete
-* Logged in users can view members of the servers that they are members of. 
-* Logged in users can join a server that they are not yet a member of.
-* Logged in users can leave a server they have joined
+* Logged in users can join a space. 
+* Logged in users can read questions in spaces.
+* Logged in users can leave a space they have joined
 
 ## Future Features
 * Direct Messages
-* Server owner approval for membership requests 
-* Message reactions
-* Emoji bar available when typing a message
-* Gifs
+
