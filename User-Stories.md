@@ -52,17 +52,17 @@
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent questions.
   * When I'm on the homepage:
     * I can view the ten most recent questions.
-      * So that I can read and answer the questions of my interest groups and people I follow.
+      * So that I can read questions and answer the questions of my interest groups and people I follow.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific question and its associated answers and upvotes.
   * When I'm on the `/:question-title` page:
     * I can view the content of the question, as well as the associated answers and upvotes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts in the comments.
+      * So that I can read and interact with the thoughts of other users, and add my own thoughts in the comments.
 
 ### Updating Questions
 
 * As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that question appears.
-  * When I'm on the `/:question-title` and it is my question, or i am on the `/profile/:username` page looking at my feed:
+  * When I'm on the `/:question-title` and it is my question, or i am on the `/profile/:username/questions` page looking at my feed:
     * I can click "Edit" to make permanent changes to the question I have posted.
       * So that I can fix any errors I make in my questions.
 
@@ -74,3 +74,35 @@
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
+
+
+## Answers
+
+### Create Answers
+
+* As a logged in user, I want to be able to post new Answers.
+  * When I'm on the homepage:
+    * I can write and submit a new answer.
+
+### Viewing Answers
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent answers.
+  * When I'm on the homepage:
+    * I can view recent answers.
+      * So that I can read and comment on the answers.
+
+* As a logged in _or_ logged out user, I want to be able to view a answer.
+  * When I'm on the `/:question-title` page:
+    * I can view the content of the question, as well as the associated answers and upvotes.
+      * So that I can read and interact with the thoughts of my friends, and add my own thoughts in the comments.
+
+### Updating Answers
+* As a logged in user, I want to be able to edit my Answers by clicking an Edit button associated with the question anywhere that question appears.
+  * When I'm on the `/:question-title` and it is my answer to a question, or i am on the `/profile/:username/answers` or the home page looking at my feed:
+    * I can click "Edit" to make permanent changes to the answer I have posted.
+      * So that I can fix any errors I make in my answers.
+
+### Deleting Answers
+* As a logged in user, I want to be able to delete my answers by clicking a Delete button associated with the answer.
+  * When I'm on the `/:question-title` and it is my question, or i am on the `/profile/:username` page looking at my feed:
+    * I can click "Delete" to permanently delete a answers I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
