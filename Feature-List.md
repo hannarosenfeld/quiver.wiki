@@ -1,14 +1,14 @@
 # MVP List 
 Quiver, a Quora clone, is a website for users to ask and answer questions.
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 0. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't ask, answer or upvote questions without logging in.
 * Logged in users are directed to their home page after logging in.
 * Logged out users are directed back to the login page.
 
-## 2. Questions - create, read, update, delete
+## 1. Questions - create, read, update, delete
 * Logged in users ask questions.
 * Logged in users can update their own questions.
 * Logged in users can see all questions.
